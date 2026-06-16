@@ -1,0 +1,12 @@
+streamlit
+streamlit-extras
+pandas
+numpy
+yfinance
+altair
+ta
+TA-Lib
+mplfinance
+pytz
+scikit-learn
+pycaret
